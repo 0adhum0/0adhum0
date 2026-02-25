@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZweiteChance – Marktplatz für Second Hand</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="top-nav">
+        <h1>ZweiteChance</h1>
+        <button class="sell-btn">+ Artikel einstellen</button>
+      </nav>
+      <div class="hero-content">
+        <h2>Finde Lieblingsstücke mit Geschichte.</h2>
+        <p>
+          Nachhaltig einkaufen, clever sparen und gebrauchten Dingen ein neues
+          Zuhause geben.
+        </p>
+        <form id="search-form" class="search-row">
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Suche nach Möbeln, Kleidung, Technik …"
+            aria-label="Suche nach Produkten"
+          />
+          <select id="category-filter" aria-label="Kategorie filtern">
+            <option value="all">Alle Kategorien</option>
+            <option value="Möbel">Möbel</option>
+            <option value="Mode">Mode</option>
+            <option value="Technik">Technik</option>
+            <option value="Sport">Sport</option>
+          </select>
+          <button type="submit">Suchen</button>
+        </form>
+      </div>
+    </header>
+
+    <main>
+      <section class="stats">
+        <article>
+          <strong>12.000+</strong>
+          <span>aktive Anzeigen</span>
+        </article>
+        <article>
+          <strong>6.500+</strong>
+          <span>verkaufte Artikel diesen Monat</span>
+        </article>
+        <article>
+          <strong>95%</strong>
+          <span>zufriedene Nutzer:innen</span>
+        </article>
+      </section>
+
+      <section class="listing-section">
+        <div class="section-head">
+          <h3>Beliebte Angebote</h3>
+          <p id="results-count"></p>
+        </div>
+        <div id="listing-grid" class="listing-grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 ZweiteChance · Second Hand neu gedacht.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
